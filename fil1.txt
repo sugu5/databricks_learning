@@ -1,0 +1,5 @@
+1. Create free azure account
+2. Create data lake in blob storage containers
+3. create azure databricks notebook
+4. create computation resource 
+5. create note book and attach computation resource.

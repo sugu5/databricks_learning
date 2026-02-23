@@ -1,0 +1,5 @@
+chapter 1 
+magic commands ----start with %(language) to use in notebook
+DBFS--(databricks file system)
+    a) URL ---file semantics(abstracts the url)
+    b) mount on the external storage

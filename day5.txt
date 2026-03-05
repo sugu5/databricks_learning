@@ -1,0 +1,11 @@
+1. How delete works in delta tables (using delta logs)
+2. Tombstoning
+
+
+3. Data versioning
+    a. Desribe history dbname.tablename;
+4. Time travel 
+    a. restore table dbname.tablename to version as of 2;
+5. Vaccum --to permantatly(hard) delete the data in delta lake 
+6. OPtimize(merge smaller partitons avoids small files problem)
+7. Z-order--sort the data based on the column and makes similar values to the closer 

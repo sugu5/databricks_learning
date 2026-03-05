@@ -1,0 +1,10 @@
+1. Databricks Utilites
+    a. dbutils.fs() --------- TO get how many folders and files under containers or any cloud locations 
+        1.abfss://<containername><data-lake-name>.dfs.core.windows.net/ 
+    b. dbutils.widgets.text("param_name",'default_value') ------Takes input params dynamically   
+    c.dbutils.widgets.get('param_name') -----Fetch value for param_name
+2. create scope using azure Keyvalut
+
+3. Azure Keyvalut --to store secrets
+    a. dbutils.secrets.list(scope=scope-name)
+    b. dbutils.secrets.get(scope='scope-name', key='secret-name')

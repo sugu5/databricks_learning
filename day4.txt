@@ -1,0 +1,4 @@
+1. Delta Lake ---(maintain logs)--deltalog/translog(maintain metadata over the data)
+2. Delta tables ----external delta tables vs managed delta tables 
+          a.managed delta tables ---same cloud storage and metastore
+          b.external delta tables
